@@ -1,6 +1,6 @@
-[Introduction](Introduction)  
-[Changes](Changelog)  
+* [Introduction](Introduction)  
+* [Changes](Changelog)  
 
-[Setup](Installation)  
-[Usage](Usage)  
+* [Setup](Installation)  
+* [Usage](Usage)  
 1. 
