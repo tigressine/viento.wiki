@@ -1,4 +1,4 @@
-[Introduction](Introduction)  
+[Introduction](Home#introduction)  
 
 [Setup](Setup)    
 1\) [Installation](Setup#installation)  
