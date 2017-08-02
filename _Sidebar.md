@@ -1,9 +1,9 @@
 [Introduction](Introduction)  
 
 [Setup](Setup)    
-1\) [Installation](Installation)  
-2\) [Rclone Setup](RcloneSetup)  
-3\) [viento Setup](vientoSetup)  
+1\) [Installation](Setup#installation)  
+2\) [Rclone Setup](Setup#rclone-setup)  
+3\) [viento Setup](Setup#viento-setup)  
 
 [Usage](Usage)  
 
