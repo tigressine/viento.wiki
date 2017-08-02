@@ -1,9 +1,13 @@
 [Introduction](Introduction)  
-[Changes](Changelog)  
 
 [Setup](Installation)  
-|[Installation](Installation)  
-|[Rclone Setup](Rclone Setup)  
-|[viento Setup](viento Setup)  
+1\) [Installation](Installation)  
+2\) [Rclone Setup](RcloneSetup)  
+3\) [viento Setup](vientoSetup)  
+
 [Usage](Usage)  
-1. 
+
+[Changes](Changelog)  
+[Future Updates](Planned)  
+[Contributors](Contributors)  
+[License](License)
