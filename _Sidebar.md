@@ -1,6 +1,6 @@
 [Introduction](Introduction)  
 
-[Setup](Installation)  
+[Setup](Installation)    
 1\) [Installation](Installation)  
 2\) [Rclone Setup](RcloneSetup)  
 3\) [viento Setup](vientoSetup)  
