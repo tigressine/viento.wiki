@@ -1,19 +1,44 @@
+Follow these instructions exactly and in order if you want to program to function properly. Feel free to [leave feedback](https://github.com/tgsachse/viento/issues) or [make suggestions](https://github.com/tgsachse/viento/issues) on making the setup process easier/faster.
+
 # Installation
+**Arch Linux:**  
+Viento can be found in the AUR by following [this link](https://aur.archlinux.org/packages/viento-git/)! To install, make sure you've read through the [Arch Linux wiki page](https://wiki.archlinux.org/index.php/Arch_User_Repository#Installing_packages) on how to install packages from the AUR. In short, run these commands inside a directory in your home folder where you'd like to save your AUR files (such as *~/AUR*):
+```
+$ git clone https://aur.archlinux.org/viento-git.git
+$ cd viento-git
+$ makepkg -si
+```
+[Proceed to Rclone setup](Setup#rclone-setup).  
 
-g  
-g  
-g   
-g  
-g  
-gg  
-jjjjj  
+**(Soon) PIP:**  
+I plan to add PIP support by 0.7.0-beta. Hopefully PIP installation will cover any Linux users who are using other distributions that I don't *yet* have plans to cover.  
 
+**(Soon) Fedora:**  
+I plan to add Fedora support by 0.7.0-beta. At this time, give manual installation a shot!
 
+**(Soon) Ubuntu:**  
+I plan to add Ubuntu support by 0.7.0-beta. At this time, give manual installation a shot!  
 
+**Manual Installation:**  
+Only install this way if I have not yet added support for your distribution and you cannot install through pip. Before you start, make sure you have *python 3.6*, *python-termcolor*, and *rclone* properly installed. I highly recommend installing these through your distribution's package manager rather than trying to manually install them.
 
-jkkk  
-
-hhh  
+To begin, change to a directory where you'd like to download the setup files (like *~/tmp*) and then execute these commands:
+```
+$ git clone https://github.com/tgsachse/viento.git
+$ cd viento
+```
+Now you have all the necessary files in a directory named *viento*. To grant execute permissions to all *.py* files:
+```
+$ chmod +x viento viento_daemon.py viento_setup.py viento_utils.py
+```
+Next you will move the 4 included *.py* files to their final location. The first file, named *viento* with no file extension, must be moved to */usr/bin*. The remaining 3 files, *viento_daemon.py*, *viento_setup.py*, and *viento_utils.py* all have to be sent to your Python install's *site-packages* folder. Execute the following commands to move everything (these use *site-packages*'s default location, however this location could be different for you if you have a weird python setup:
+```
+$ sudo mv viento /usr/bin
+$ sudo mv viento_daemon.py /usr/lib/python3.6/site-packages
+$ sudo mv viento_setup.py /usr/lib/python3.6/site-packages
+$ sudo mv viento_utils.py /usr/lib/python3.6/site-packages
+```
+Feel free to delete the *viento* directory that you made when you ran the *git clone* command. Next you should proceed to [Rclone Setup](Setup#rclone-setup).  
 
 # Rclone Setup
 jjj  
