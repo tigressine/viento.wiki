@@ -9,5 +9,4 @@
 
 [Changes](Changes)  
 [Future Updates](Planned)  
-[Contributors](Contributors)  
 [License](License)
