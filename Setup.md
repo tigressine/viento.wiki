@@ -42,7 +42,25 @@ $ sudo mv viento_utils.py /usr/lib/python3.6/site-packages
 Feel free to delete the *viento* directory that you made when you ran the *git clone* command. Next, [proceed to Rclone setup](Setup#rclone-setup).  
 
 # Rclone Setup
-jjj  
+To [setup Rclone](https://rclone.org/docs/#configure) you must run ```rclone setup``` and create a 'remote' specific to the cloud storage system you wish to use with Viento (you can do this multiple times for multiple cloud storage systems). When you run ```rclone setup``` an interactive prompt will appear in your terminal to help you set up a remote. The requirements are different for each remote so click the link below for the cloud storage system you wish to setup:  
+[Google Drive](https://rclone.org/drive/)  
+[Amazon S3](https://rclone.org/s3/)  
+[Swift / Rackspace Cloudfiles / Memset Memstore](https://rclone.org/swift/)  
+[Dropbox](https://rclone.org/dropbox/)  
+[Google Cloud Storage](https://rclone.org/googlecloudstorage/)  
+[Local filesystem](https://rclone.org/local/)  
+[Amazon Drive](https://rclone.org/amazonclouddrive/)  
+[Backblaze B2](https://rclone.org/b2/)  
+[Hubic](https://rclone.org/hubic/)  
+[Microsoft OneDrive](https://rclone.org/onedrive/)  
+[Yandex Disk](https://rclone.org/yandex/)  
+[SFTP](https://rclone.org/sftp/)  
+[FTP](https://rclone.org/ftp/)  
+[HTTP](https://rclone.org/http/)  
+[Crypt](https://rclone.org/crypt/)  
 
-jjjj   
+
+
+
+
 # Viento Setup
