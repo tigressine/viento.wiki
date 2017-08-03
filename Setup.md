@@ -2,13 +2,14 @@ Follow these instructions exactly and in order if you want to program to functio
 
 # Installation
 **Arch Linux:**  
-Viento can be found in the AUR by following [this link](https://aur.archlinux.org/packages/viento-git/)! To install, make sure you've read through the [Arch Linux wiki page](https://wiki.archlinux.org/index.php/Arch_User_Repository#Installing_packages) on how to install packages from the AUR. In short, run these commands inside a directory in your home folder where you'd like to save your AUR files (such as *~/AUR*):
+Viento can be found in the AUR by following [this link](https://aur.archlinux.org/packages/viento-git/)! To install, make sure you've read through the Arch Linux [wiki page](https://wiki.archlinux.org/index.php/Arch_User_Repository#Installing_packages) on how to install packages from the AUR. You'll need to have the [```base-devel```](https://www.archlinux.org/groups/x86_64/base-devel/) group installed (for tools like [```git```](https://wiki.archlinux.org/index.php/Git) and [```makepkg```](https://wiki.archlinux.org/index.php/makepkg)). In short, run these commands inside a directory in your home folder where you'd like to save your AUR files (such as *~/AUR*):
 ```
+$ sudo pacman -S base-devel
 $ git clone https://aur.archlinux.org/viento-git.git
 $ cd viento-git
 $ makepkg -si
 ```
-[Proceed to Rclone setup](Setup#rclone-setup).  
+Next, [proceed to Rclone setup](Setup#rclone-setup).  
 
 **(Soon) PIP:**  
 I plan to add PIP support by 0.7.0-beta. Hopefully PIP installation will cover any Linux users who are using other distributions that I don't *yet* have plans to cover.  
@@ -38,7 +39,7 @@ $ sudo mv viento_daemon.py /usr/lib/python3.6/site-packages
 $ sudo mv viento_setup.py /usr/lib/python3.6/site-packages
 $ sudo mv viento_utils.py /usr/lib/python3.6/site-packages
 ```
-Feel free to delete the *viento* directory that you made when you ran the *git clone* command. Next you should proceed to [Rclone Setup](Setup#rclone-setup).  
+Feel free to delete the *viento* directory that you made when you ran the *git clone* command. Next, [proceed to Rclone setup](Setup#rclone-setup).  
 
 # Rclone Setup
 jjj  
