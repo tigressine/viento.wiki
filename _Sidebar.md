@@ -8,6 +8,6 @@
 [Usage](Usage)  
 
 [Changes](Changes)  
-[Future Updates](Planned)  
+[Future Updates](Planned-Changes)  
 [Contributors](Home#contributors)  
 [License](License)
