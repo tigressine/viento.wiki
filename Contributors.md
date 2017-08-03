@@ -1,1 +1,0 @@
-Primary is YA BOI TGSACHSE WHAT NOW
