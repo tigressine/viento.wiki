@@ -7,7 +7,7 @@
 [Setup](Setup)    
 1\) [Installation](Setup#installation)  
 2\) [Rclone Setup](Setup#rclone-setup)  
-3\) [viento Setup](Setup#viento-setup)  
+3\) [Viento Setup](Setup#viento-setup)  
 
 [Usage](Usage)  
 
