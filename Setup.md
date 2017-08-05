@@ -103,6 +103,48 @@ Viento uses 'drafts' to determine what files/directories to transfer, where, and
 * The *source* and *destination* are the paths for the files/directories that you wish to transfer with Viento. **These must be absolute paths** (e.g. *~/Documents* is invalid. Use */home/tgsachse/Documents* instead).  
 * The *interval* is the desired amount of time, in minutes, between each transfer attempt.
 * The *method* is the type of Rclone transfer for the draft. 3 types are supported: [sync](https://rclone.org/commands/rclone_sync/), [copy](https://rclone.org/commands/rclone_copy/), and [move](https://rclone.org/commands/rclone_move/). 
-    * [Sync](https://rclone.org/commands/rclone_sync/) makes the *destination* and the *source* identical, modifying only the *destination*. Files in the destination that no longer exist in *source* will be deleted.
-    * [Copy](https://rclone.org/commands/rclone_copy/) duplicates new files from the *source* to the *destination*. Files deleted from *source* are not deleted in *destination* using this *method*.
-    * [Move](https://rclone.org/commands/rclone_move/) moves files from *source* to *destination*. Files are afterwards removed from *source*.
+    * 'Sync' makes the *destination* and the *source* identical, modifying only the *destination*. Files in the destination that no longer exist in *source* will be deleted.
+    * 'Copy' duplicates new files from the *source* to the *destination*. Files deleted from *source* are not deleted in *destination* using this *method*.
+    * 'Move' transfers files from *source* to *destination*. Files are afterwards removed from *source*.
+
+To make a new draft, you'll enter the ```n``` command and then fill out the form asking for the draft's constituent parts. For this example my source will be */home/tgsachse/Backup Documents* and my destination will be a Google Drive folder named *Backup Docs*. The name I gave to my Google Drive remote that I created during Rclone setup is *gd*, so the absolute path for my destination, the remote directory on my Google Drive is *gd:Backup Docs*. Here's the example in the interactive prompt:
+```
+Enter a command. ('h' for help)
+> n
+Source (absolute path): /home/tgsachse/Backup Documents
+Destination (absolute path): gd:Backup Docs
+Interval (minutes): 180
+Method (sync/copy/move): copy
+Is this correct? (Y/n)
+> y
+```
+Now that we have a new draft made, we have to write our changes to the drafts file that is used by the Viento daemon. After writing we can quit the setup utility. Run these commands:
+```
+Enter a command. ('h' for help)
+> w
+1 change saved to file.
+Enter a command. ('h' for help)
+> q
+Are you sure you'd like to quit? (Y/n)
+> y
+```
+That's it! If you'd like to enable the daemon to run at startup then enter this command:
+```
+$ viento enable
+```
+If the program prompts you to create a service file, enter 'y' to continue. This will create a service file at the listed location for [systemd](https://www.freedesktop.org/wiki/Software/systemd/) to read at startup each boot. Now run this last command to start the daemon!
+```
+$ viento start
+```
+You can check the status of the daemon with:
+```
+$ viento status
+```
+You can also check the log files located in the .viento folder, which is in your home directory by default.
+```
+$ cd ~/.viento/logs
+$ ls
+$ vim log1.log
+```
+
+That's it! Check out [Usage](Usage) for more detail about all the abilities of Viento.
