@@ -68,3 +68,24 @@ All of these examples provided on the rclone site produce a 'remote' named 'remo
 Finally, [proceed to Viento setup](Setup#viento-setup).  
 
 # Viento Setup
+NOTE: Viento does not work with remote directories if Rclone has not been set up with at least 1 remote. Follow the process as laid out in [Rclone Setup](Setup#rclone-setup) above or else you won't be able to send files to remote directories.  
+You can interact with Viento from the command line, using the following syntax:
+```
+$ viento [command]
+```
+Currently, Viento has 10 commands. They are as follows:
+* **setup** - Runs the Viento Setup Utility to configure Viento.  
+* **start** - Start an instance of the Viento daemon.  
+* **stop** - Stops the daemon.  
+* **enable** - Enables the daemon to run at startup.  
+* **disable** - Disables the daemon from running at startup.  
+* **status** - Prints the status of the daemon to the screen.  
+* **version** - Prints Viento version information.  
+* **force** - Starts an interactive prompt to force a specific draft to transfer files.  
+* **stats** - Shows some fun statistics!  
+* **help** - Lists these commands.  
+
+To setup Viento for the first time or make changes, run:
+```
+$ viento setup
+```
