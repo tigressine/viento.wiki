@@ -1,5 +1,5 @@
-#General Commands
+# General Commands
 
-#Setup Commands
+# Setup Commands
 
-#Tips and Tricks
+# Tips and Tricks
