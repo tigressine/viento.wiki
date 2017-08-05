@@ -69,36 +69,11 @@ Finally, [proceed to Viento setup](Setup#viento-setup).
 
 # Viento Setup
 NOTE: Viento does not work with remote directories if Rclone has not been set up with at least 1 remote. Follow the process as laid out in [Rclone Setup](Setup#rclone-setup) above or else you won't be able to send files to remote directories.  
-You can interact with Viento from the command line, using the following syntax:
-```
-$ viento [command]
-```
-Currently, Viento has 10 commands. They are as follows:
-* **setup** - Runs the Viento Setup Utility to configure Viento.  
-* **start** - Start an instance of the Viento daemon.  
-* **stop** - Stops the daemon.  
-* **enable** - Enables the daemon to run at startup.  
-* **disable** - Disables the daemon from running at startup.  
-* **status** - Prints the status of the daemon to the screen.  
-* **version** - Prints Viento version information.  
-* **force** - Starts an interactive prompt to force a specific draft to transfer files.  
-* **stats** - Shows some fun statistics!  
-* **help** - Lists these commands.  
-
 To setup Viento for the first time or make changes, run:
 ```
 $ viento setup
 ```
-An interactive window will appear that accepts single-letter commands. There are 8 setup commands and they are as follows:  
-* **h** (help) - Displays a list of commands  
-* **n** (new) - Creates a new draft.  
-* **r** (remove) - Removes a specific draft.  
-* **e** (edit) - Edits a specific draft.  
-* **l** (list) - Lists all drafts.  
-* **w** (write) - Writes changes to file and signals the daemon to reload its configuration.  
-* **c** (clear) - Clears all changes since last write.  
-* **q** (quit) - Quits the setup utility.  
-
+An interactive window will appear that accepts single-letter commands.  
 Viento uses 'drafts' to determine what files/directories to transfer, where, and when. A draft has 4 parts: its *source*, *destination*, *interval*, and *method*.
 * The *source* and *destination* are the paths for the files/directories that you wish to transfer with Viento. **These must be absolute paths** (e.g. *~/Documents* is invalid. Use */home/tgsachse/Documents* instead).  
 * The *interval* is the desired amount of time, in minutes, between each transfer attempt.
@@ -107,7 +82,7 @@ Viento uses 'drafts' to determine what files/directories to transfer, where, and
     * 'Copy' duplicates new files from the *source* to the *destination*. Files deleted from *source* are not deleted in *destination* using this *method*.
     * 'Move' transfers files from *source* to *destination*. Files are afterwards removed from *source*.
 
-To make a new draft, you'll enter the ```n``` command and then fill out the form asking for the draft's constituent parts. For this example my source will be */home/tgsachse/Backup Documents* and my destination will be a Google Drive folder named *Backup Docs*. The name I gave to my Google Drive remote that I created during Rclone setup is *gd*, so the absolute path for my destination, the remote directory on my Google Drive is *gd:Backup Docs*. Here's the example in the interactive prompt:
+To make a new draft, you'll enter the 'new' command and then fill out the form asking for the draft's constituent parts. For this example my source will be */home/tgsachse/Backup Documents* and my destination will be a Google Drive folder named *Backup Docs*. The name I gave to my Google Drive remote that I created during Rclone setup is *gd*, so the absolute path for my destination, the remote directory on my Google Drive is *gd:Backup Docs*. Here's the example in the interactive prompt:
 ```
 Enter a command. ('h' for help)
 > n
