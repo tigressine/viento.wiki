@@ -10,9 +10,9 @@
 3\) [Viento Setup](Setup#viento-setup)  
 
 [Usage](Usage)  
-1\) [General Commands](Usage#general-commands)
-2\) [Setup Commands](Usage#setup-commands)
-3\) [Tips and Tricks](Usage#tips-and-tricks)
+1\) [General Commands](Usage#general-commands)  
+2\) [Setup Commands](Usage#setup-commands)  
+3\) [Tips and Tricks](Usage#tips-and-tricks)  
 
 [Changes](Changes)  
 [Future Updates](Future-Updates)  
