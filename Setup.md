@@ -21,6 +21,8 @@ I plan to add Fedora support by 0.7.0-beta. At this time, give manual installati
 I plan to add Ubuntu support by 0.7.0-beta. At this time, give manual installation a shot!  
 
 **Manual Installation:**  
+NOTE: If your system does not use [systemd](https://www.freedesktop.org/wiki/Software/systemd/) then Viento will not function properly, as Viento is a systemd-reliant daemon. Most major Linux distributions use systemd, so you're probably fine, but if you're unsure, do a quick search online.  
+
 Only install this way if I have not yet added support for your distribution and you cannot install through pip. Before you start, make sure you have [*Python 3.6*](https://www.python.org/downloads/), [*termcolor*](https://pypi.python.org/pypi/termcolor), and [*Rclone*](https://rclone.org/downloads/) properly installed. I highly recommend installing these through your distribution's package manager rather than trying to manually install them.
 
 To begin, change to a directory where you'd like to download the setup files (like *~/tmp*) and then execute these commands:
@@ -107,7 +109,7 @@ If you'd like to enable the daemon to run at startup then enter this command:
 ```
 $ viento enable
 ```
-If the program prompts you to create a service file, enter 'y' to continue. This will create a service file at the listed location for [systemd](https://www.freedesktop.org/wiki/Software/systemd/), and systemd will read it startup each boot. Now run this last command to start the daemon!
+If the program prompts you to create a service file, enter 'y' to continue. This will create a service file for [systemd](https://www.freedesktop.org/wiki/Software/systemd/), the program in charge of running Viento at boot. Now run this last command to start the daemon!
 ```
 $ viento start
 ```
