@@ -99,4 +99,8 @@ An interactive window will appear that accepts single-letter commands. There are
 * **c** (clear) - Clears all changes since last write.  
 * **q** (quit) - Quits the setup utility.  
 
-Viento uses 'drafts' to determine what files/directories to transfer, where, and when. A draft has 4 parts: its *source*, *destination*, *interval, and *method*. The *source* and *destination* are the paths for the files/directories that you wish to transfer with Viento. THESE MUST BE ABSOLUTE PATHS (e.g. *~/Documents* is invalid. Use */home/tgsachse/Documents* instead).
+Viento uses 'drafts' to determine what files/directories to transfer, where, and when. A draft has 4 parts: its *source*, *destination*, *interval*, and *method*.
+* The *source* and *destination* are the paths for the files/directories that you wish to transfer with Viento. **These must be absolute paths** (e.g. *~/Documents* is invalid. Use */home/tgsachse/Documents* instead).  
+* The *interval* is the desired amount of time, in minutes, between each transfer attempt.
+* The *method* is the type of Rclone transfer for the draft. 3 types are supported: [sync](https://rclone.org/commands/rclone_sync/), copy, and move. 
+    * [Sync](https://rclone.org/commands/rclone_sync/) makes the *destination* and the *source* identical, modifying only the *destination*. Files in the destination that no longer exist in *source* will be deleted.
