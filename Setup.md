@@ -63,17 +63,17 @@ and create a 'remote' specific to the cloud storage system you wish to use with 
 * [HTTP](https://rclone.org/http/)  
 * [Crypt](https://rclone.org/crypt/)  
 
-All of these examples provided on the rclone site produce a 'remote' named 'remote', however the remote can be named anything you'd like. You'll probably want to keep it's name short and sweet for display purposes in Viento's logs and the Viento setup utility. For example, I named my Google Drive remote 'gd'.  
+All of these examples provided on the Rclone site produce a 'remote' named 'remote', however the remote can be named anything you'd like. You'll probably want to keep it's name short and sweet for display purposes in Viento's logs and the Viento setup utility. You may wish to name your Google Drive remote 'gd', for example.  
 
 Finally, [proceed to Viento setup](Setup#viento-setup).  
 
 # Viento Setup
-NOTE: Viento does not work with remote directories if Rclone has not been set up with at least 1 remote. Follow the process as laid out in [Rclone Setup](Setup#rclone-setup) above or else you won't be able to send files to remote directories.  
-To setup Viento for the first time or make changes, run:
+NOTE: Viento does not work with remote directories if Rclone has not been set up with at least 1 remote. Follow the process in [Rclone Setup](Setup#rclone-setup) above, or else you won't be able to send files to remote directories.  
+
+To setup Viento for the first time or make changes to the configuration, run:
 ```
 $ viento setup
 ```
-An interactive window will appear that accepts single-letter commands.  
 Viento uses 'drafts' to determine what files/directories to transfer, where, and when. A draft has 4 parts: its *source*, *destination*, *interval*, and *method*.
 * The *source* and *destination* are the paths for the files/directories that you wish to transfer with Viento. **These must be absolute paths** (e.g. *~/Documents* is invalid. Use */home/tgsachse/Documents* instead).  
 * The *interval* is the desired amount of time, in minutes, between each transfer attempt.
@@ -82,7 +82,7 @@ Viento uses 'drafts' to determine what files/directories to transfer, where, and
     * 'Copy' duplicates new files from the *source* to the *destination*. Files deleted from *source* are not deleted in *destination* using this *method*.
     * 'Move' transfers files from *source* to *destination*. Files are afterwards removed from *source*.
 
-To make a new draft, you'll enter the 'new' command and then fill out the form asking for the draft's constituent parts. For this example my source will be */home/tgsachse/Backup Documents* and my destination will be a Google Drive folder named *Backup Docs*. The name I gave to my Google Drive remote that I created during Rclone setup is *gd*, so the absolute path for my destination, the remote directory on my Google Drive is *gd:Backup Docs*. Here's the example in the interactive prompt:
+To make a new draft, enter the 'new' command and then fill out the form asking for the draft's constituent parts. The following example uses */home/tgsachse/Backup Documents* as the source and a Google Drive folder named *Backup Docs* as the destination. The absolute path for the destination is *gd:Backup Docs*, (more generally, the absolute path for any remote directory is 'remote_name:path/to/directories'). The interval is 180 minutes (3 hours) and the files will be copied from source to destination. Here's the example in the interactive prompt:
 ```
 Enter a command. ('h' for help)
 > n
@@ -93,7 +93,7 @@ Method (sync/copy/move): copy
 Is this correct? (Y/n)
 > y
 ```
-Now that we have a new draft made, we have to write our changes to the drafts file that is used by the Viento daemon. After writing we can quit the setup utility. Run these commands:
+Now that you've made a new draft, you must write your changes to the drafts file with the 'write' command. After writing you can quit the setup utility. Run these to finish:
 ```
 Enter a command. ('h' for help)
 > w
@@ -103,11 +103,11 @@ Enter a command. ('h' for help)
 Are you sure you'd like to quit? (Y/n)
 > y
 ```
-That's it! If you'd like to enable the daemon to run at startup then enter this command:
+If you'd like to enable the daemon to run at startup then enter this command:
 ```
 $ viento enable
 ```
-If the program prompts you to create a service file, enter 'y' to continue. This will create a service file at the listed location for [systemd](https://www.freedesktop.org/wiki/Software/systemd/) to read at startup each boot. Now run this last command to start the daemon!
+If the program prompts you to create a service file, enter 'y' to continue. This will create a service file at the listed location for [systemd](https://www.freedesktop.org/wiki/Software/systemd/), and systemd will read it startup each boot. Now run this last command to start the daemon!
 ```
 $ viento start
 ```
@@ -122,4 +122,4 @@ $ ls
 $ vim log1.log
 ```
 
-That's it! Check out [Usage](Usage) for more detail about all the abilities of Viento.
+That's it! Check out [Usage](Usage) for complete explanations of everything else Viento can do.
