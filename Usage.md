@@ -17,7 +17,7 @@ Currently, Viento has 10 commands. They are as follows:
 
 # Setup Commands
 There are 8 setup commands and they are as follows:  
-* **h** (help) - Displays a list of commands  
+* **h** (help) - Displays a list of commands.  
 * **n** (new) - Creates a new draft.  
 * **r** (remove) - Removes a specific draft.  
 * **e** (edit) - Edits a specific draft.  
@@ -25,4 +25,5 @@ There are 8 setup commands and they are as follows:
 * **w** (write) - Writes changes to file and signals the daemon to reload its configuration.  
 * **c** (clear) - Clears all changes since last write.  
 * **q** (quit) - Quits the setup utility.  
+
 # Tips and Tricks
