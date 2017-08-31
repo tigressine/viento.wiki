@@ -1,9 +1,4 @@
-**0.6.0 Beta**  
-* New Linux Man page, accessible from the command line
-* Detailed wiki on GitHub
-* Extensive help from within the setup utility (potentially just display the man page)
-* Check user's Rclone setup and prompt user if Rclone has not yet been set up
-* Fix reaction bug (does not appear to be working in 0.5.0 beta)
+NOTE: Project no longer being supported.
 
 **0.7.0 Beta**
 * Goal is to get past this release before August 18th, afterwards school starts and development will likely slow
