@@ -6,6 +6,8 @@ Thank you for choosing Viento! This program is designed to send your files throu
 * Save your dotfiles to Google Drive every 8 hours.
 * Keep Dropbox files up-to-date with Google Drive files.  
 
+NOTE: No longer being supported. I made this program over the summer when I still used Arch Linux, but I have since switched distros and my needs have changed.
+
 Feel free to browse the wiki for more information by clicking the links located to the right. You can also [skip straight to installation and setup](Setup).
 # History and Purpose
 I made Viento because I wanted to keep files synced between my Arch Linux desktop and my Chromebook with Google Drive, however I found that Google Drive did not officially support for Linux (despite ChomeOS being based off of Linux?). Some paid solutions existed to help me sync my files, but after more research I chose [Rclone](https://rclone.org/), a [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), [CLI](https://en.wikipedia.org/wiki/Command-line_interface) alternative. With Rclone, whenever I wanted to sync my files I would have to run a Rclone command--I wanted something automatic, akin to what Windows users enjoy with Google Drive support. Instead of giving up, I decided to make what I needed! Viento is the solution to my problem.  
@@ -18,7 +20,7 @@ Rclone Author: [Nick Craig-Wood](https://github.com/ncw)
 Rclone Contributors: [Listed here](https://rclone.org/authors/)
 
 # Release Information
-Version: [0.5.0-beta](Changes#050-beta)  
+Version: [0.6.0-beta](Changes#060-beta)  
 Initial Release: 7/13/2017  
-Current Release: 8/01/2017  
+Current Release: 8/31/2017  
 License: [GNU GPLv3](License)
