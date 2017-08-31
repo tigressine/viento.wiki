@@ -1,3 +1,10 @@
+**0.6.0 Beta**  
+* New Linux Man page, accessible from the command line
+* Detailed wiki on GitHub
+* Extensive help from within the setup utility (potentially just display the man page)
+* Check user's Rclone setup and prompt user if Rclone has not yet been set up
+* Fix reaction bug
+
 **0.5.0 Beta**  
 * Added UPCOMING.md and CHANGES.md  
 * Revamped the docstrings for all methods across the program  
